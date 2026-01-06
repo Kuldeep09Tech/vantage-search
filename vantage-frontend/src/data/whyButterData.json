@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "title": "Proven Expertise",
+        "description": "Our team comprises IIM Calcutta graduates (2021 batch) with deep experience at top-tier firms including Alvarez & Marsal, PwC, and Deloitte. We combine consulting rigor with operational excellence, bringing a data-driven approach to executive search.",
+        "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=2000&auto=format&fit=crop"
+    },
+    {
+        "id": 2,
+        "title": "Deep Understanding of Business Needs",
+        "description": "We are former operators who have been in your shoes. Having managed teams and driven business outcomes, we understand the context behind every hire. We act as extensions of your team, not just recruiters.",
+        "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=2000&auto=format&fit=crop"
+    },
+    {
+        "id": 3,
+        "title": "Extensive Network & Data Advantage",
+        "description": "Access to a proprietary database of 50,000+ Tier-1 B-school graduates, alumni from top consulting firms (BCG, McKinsey, Bain), and a network spanning tech, finance, and operations. Our network isn't just broad—it's deep.",
+        "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=2000&auto=format&fit=crop"
+    }
+]

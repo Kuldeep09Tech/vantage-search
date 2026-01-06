@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "company": "Swiss Wealth-Tech",
+        "stats": "CHF 80BN+AUM",
+        "roles": "Core Leadership team"
+    },
+    {
+        "id": 2,
+        "company": "Food-tech Startup",
+        "stats": "Ex-BCG Founder",
+        "roles": "Growth & Performance Marketing Head"
+    },
+    {
+        "id": 3,
+        "company": "Health-Tech Unicorn",
+        "stats": "Flipkart-backed",
+        "roles": "National Sales Head & VP Roles"
+    },
+    {
+        "id": 4,
+        "company": "B2B Marketplace",
+        "stats": "Fruits & Vegetables",
+        "roles": "Head of Corporate Affairs"
+    },
+    {
+        "id": 5,
+        "company": "Tech Startup Series A",
+        "stats": "Accel-backed",
+        "roles": "VP Engineering & Head of Product"
+    },
+    {
+        "id": 6,
+        "company": "B2B Commerce Platform",
+        "stats": "GIC-led Series C",
+        "roles": "Head of Operations & Regional Lead"
+    },
+    {
+        "id": 7,
+        "company": "Cybersecurity Startup",
+        "stats": "$20M Valuation",
+        "roles": "Engineering Head & Talent Lead"
+    },
+    {
+        "id": 8,
+        "company": "Crypto Exchange",
+        "stats": "$5M+ ARR, 1.2M+ Users",
+        "roles": "CTO & Principal Officer"
+    }
+]

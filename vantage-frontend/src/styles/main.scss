@@ -1,0 +1,55 @@
+/* 1. Import Google Fonts (Inter for body, Merriweather for headings) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&display=swap');
+
+/* 2. Load Tailwind CSS (CRITICAL - This fixes the broken layout) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. Global HTML/Body Settings */
+html {
+    scroll-behavior: smooth;
+    /* Smooth scrolling when clicking links */
+}
+
+body {
+    background-color: #FFFDF5;
+    /* Vantage Cream Background */
+    color: #111111;
+    /* Vantage Dark Text */
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    /* Makes fonts look sharper on Mac */
+    overflow-x: hidden;
+    /* Prevents horizontal scrollbar issues */
+}
+
+/* 4. Headings (Optional: Enforce Serif on all h1-h6) */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Merriweather', serif;
+}
+
+/* 5. Custom Scrollbar (Premium Gold Look) */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #D4AF37;
+    /* Vantage Gold */
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #bfa040;
+    /* Slightly darker on hover */
+}

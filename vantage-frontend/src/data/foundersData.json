@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "name": "Harshit",
+        "title": "Co-Founder",
+        "description": "IIM Calcutta '21 graduate with strategic expertise from Alvarez & Marsal and PwC. Harshit brings deep consulting rigor to talent acquisition.",
+        "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1000&auto=format&fit=crop",
+        "linkedin": "#"
+    },
+    {
+        "id": 2,
+        "name": "Ayush Singh",
+        "title": "Co-Founder",
+        "description": "IIM Calcutta '21 graduate with 4+ years of product experience at Naukri. Ayush understands the tech talent landscape inside out.",
+        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=1000&auto=format&fit=crop",
+        "linkedin": "#"
+    }
+]
